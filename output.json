@@ -1,0 +1,52 @@
+[
+  {
+    "domain": "postman.com",
+    "company_overview": "Postman provides a comprehensive API platform and agent stack designed to help developers and AI agents build, test, secure, and manage APIs efficiently. Trusted by over 50 million developers, it offers tools like the Context Graph, Passport, and integration with coding agents to streamline the API lifecycle.",
+    "target_audience": "Developers, engineering teams, enterprises, and AI coding agents building and managing APIs.",
+    "contact_points": [],
+    "leadership": [],
+    "confidence_score": 0.95,
+    "status": "success"
+  },
+  {
+    "domain": "supabase.com",
+    "company_overview": "Supabase is an open-source Postgres development platform that provides developers with a full relational database, authentication, instant APIs, edge functions, storage, and vector embeddings. It allows teams to build scalable applications quickly without having to manage infrastructure.",
+    "target_audience": "Software developers, engineers, startups, and enterprises looking for a backend-as-a-service or managed PostgreSQL platform.",
+    "contact_points": [
+      "legal@supabase.com",
+      "privacy@supabase.com",
+      "abuse@supabase.com",
+      "security@supabase.com",
+      "help-events@supabase.com"
+    ],
+    "leadership": [
+      {
+        "name": "Tracy Lane",
+        "role": "General Counsel",
+        "linkedin_url": null
+      }
+    ],
+    "confidence_score": 0.95,
+    "status": "success"
+  },
+  {
+    "domain": "vapi.ai",
+    "company_overview": "Vapi provides a developer platform to build, deploy, and scale advanced Voice AI agents with real-time monitoring and enterprise-grade configurability. The API-native infrastructure handles orchestration, telephony, and integrations so builders can go from prompt to production fast.",
+    "target_audience": "Developers, engineering teams, and enterprise businesses looking to build, scale, and integrate custom voice AI agents for customer support, lead qualification, and appointment scheduling.",
+    "contact_points": [],
+    "leadership": [
+      {
+        "name": "Jason Mitura",
+        "role": "VP of Software Development",
+        "linkedin_url": null
+      },
+      {
+        "name": "Alejandro Maza",
+        "role": "Chief Product & AI Officer",
+        "linkedin_url": null
+      }
+    ],
+    "confidence_score": 0.95,
+    "status": "success"
+  }
+]
